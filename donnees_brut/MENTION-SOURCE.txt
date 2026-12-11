@@ -1,0 +1,28 @@
+Base de données publique des médicaments convertie en CSV par referentiels-sante 0.9.0
+
+Source : Base de données publique des médicaments (ANSM, HAS, UNCAM)
+  https://base-donnees-publique.medicaments.gouv.fr/telechargement
+  Jeu data.gouv.fr : https://www.data.gouv.fr/datasets/base-de-donnees-publique-des-medicaments-base-officielle
+Licence : Licence Ouverte
+Dernière mise à jour de la base : 2026-11-03, date affichée sur sa page de téléchargement
+Mise à jour de chaque fichier, selon la même page :
+  bdpm-specialites.csv (CIS_bdpm.txt) : mis à jour le 2026-11-20
+  bdpm-presentations.csv (CIS_CIP_bdpm.txt) : mis à jour le 2026-11-21
+  bdpm-compositions.csv (CIS_COMPO_bdpm.txt) : mis à jour le 2026-11-20
+  bdpm-avis-smr.csv (CIS_HAS_SMR_bdpm.txt) : mis à jour le 2026-11-20
+  bdpm-avis-asmr.csv (CIS_HAS_ASMR_bdpm.txt) : mis à jour le 2026-11-20
+  bdpm-liens-avis-ct.csv (HAS_LiensPageCT_bdpm.txt) : mis à jour le 2026-11-20
+  bdpm-generiques.csv (CIS_GENER_bdpm.txt) : mis à jour le 2026-11-20
+  bdpm-conditions-prescription.csv (CIS_CPD_bdpm.txt) : mis à jour le 2026-11-20
+  bdpm-informations-importantes.csv (CIS_InfoImportantes.txt) : date non affichée par la source
+  bdpm-disponibilite.csv (CIS_CIP_Dispo_Spec.txt) : mis à jour le 2026-11-03
+Données téléchargées à la source le 2026-11-21
+
+Ces fichiers transforment les fichiers d'origine : en-têtes ajoutés, encodage UTF-8, dates au
+format ISO, nombres normalisés. Les producteurs de la base ne les ont ni produits ni validés.
+Description des colonnes : https://github.com/Irreductix/referentiels-sante/blob/main/docs/AUTRES-REFERENTIELS.md
+Outil et signalements : https://github.com/Irreductix/referentiels-sante
+
+Vous utilisez ces fichiers ? Dites-nous en une ligne ce qui vous manque ou ce qui vous gêne :
+contact@irreductix.fr, ou une discussion sur la fiche data.gouv.fr du jeu. Les prochaines
+améliorations sont choisies d'après ces retours.

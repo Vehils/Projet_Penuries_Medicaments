@@ -1,0 +1,2 @@
+# on dit a github de ne pas compter les fichiers html dans les langages (pages telechargees et graphiques)
+*.html linguist-detectable=false

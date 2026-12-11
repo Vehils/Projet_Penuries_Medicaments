@@ -1,0 +1,44 @@
+sources des données épidémies - téléchargées le 26/11/2026
+
+---- Sentinelles (Inserm) - https://www.sentiweb.fr/france/fr/?page=table
+format json, incidence par semaine
+
+IRA (infection respiratoire aiguë) - depuis 2020s16
+  inc-25-PAY-ds2 : national, source Sentinelles & IQVIA EMR
+  inc-25-RDD-ds2 : régions 2016, source Sentinelles & IQVIA EMR
+
+syndromes grippaux
+ inc-3-PAY-ds2 : national / inc-3-RDD-ds2 : régions 2016
+
+  attention : à partir de la semaine 2020s12, les incidences de cet indicateur sont estimées
+  secondairement à partir de l'indicateur Infections Respiratoires Aiguës. La comparaison
+  des estimations des syndromes grippaux entre les périodes pré-Covid-19 (1984-février 2020)
+  et post-Covid-19 (depuis mars 2020) doit donc se faire avec prudence. ( à coupler avec donnéees odisse si possible .... )
+
+
+varicelle : inc-7-PAY-ds2 (national) et inc-7-RDD-ds2 (régions 2016), récupéré après une limite "too many requests"
+
+
+
+
+pour sentinelles
+
+inc-3 = syndromes grippaux  à voir pb année avabt 2020.. inc-3 ds2 : de 2016s03 à 2026s47 -> 2018 couvert, ok
+
+inc-6 = diarrhée aiguë
+inc-7 = varicelle
+inc-25 = IRA
+
+périodes vérifiées le 26/11 :
+  inc-3 grippe : 2016s03 -> 2026s47
+  inc-6 diarrhée : 2016s03 -> 2026s47
+  inc-7 varicelle : 2016s01 -> 2026s47
+  inc-25 IRA : 2020s16 -> 2026s47 (indicateur créé avec le covid)
+
+On va aussi regardé du coté dOdyssé avec le format Parquet quand la source le proposait,
+ parce qu'il conserve les types et qu'il esdt optimisé pour Spark.  ( en tout cas c'est ce que j'ai compris)
+---- Odissé (Santé publique France) - https://odisse.santepubliquefrance.fr
+format parquet, licence ouverte 2.0
+  bronchiolite-passages-aux-urgences-et-actes-sos-medecins-france.parquet
+  bronchiolite-passages-aux-urgences-et-actes-sos-medecins-region.parquet
+  gripppe-passages-urgences-et-actes-sos-medecin_reg.parquet (régions seulement)

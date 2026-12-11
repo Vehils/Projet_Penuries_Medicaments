@@ -1,0 +1,16 @@
+﻿modèle;indicateur;valeur
+règle simple;accuracy;0,770949720670391
+logistique sans fabricants;accuracy;0,7746741154562383
+random forest sans fabricants;accuracy;0,7690875232774674
+logistique avec fabricants;accuracy;0,7728119180633147
+random forest avec fabricants;accuracy;0,7746741154562383
+règle simple;auc;0,7092021454911163
+logistique sans fabricants;auc;0,8374036205162588
+random forest sans fabricants;auc;0,823927254441837
+logistique avec fabricants;auc;0,835936976198458
+random forest avec fabricants;auc;0,8223097552799196
+règle simple;auc nouvelles;0,5
+logistique sans fabricants;auc nouvelles;0,6297348484848485
+random forest sans fabricants;auc nouvelles;0,6465698653198653
+logistique avec fabricants;auc nouvelles;0,6340488215488216
+random forest avec fabricants;auc nouvelles;0,6359427609427608

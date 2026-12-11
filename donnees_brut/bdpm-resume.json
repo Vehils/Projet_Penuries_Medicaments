@@ -1,0 +1,79 @@
+{
+  "source": "https://base-donnees-publique.medicaments.gouv.fr/telechargement",
+  "producteurs": "ANSM, HAS, UNCAM",
+  "licence": "Licence Ouverte (ANSM, HAS, UNCAM)",
+  "miseAJour": "2026-11-03",
+  "converti": "2026-11-21T16:51:24.606Z",
+  "fichiers": {
+    "specialites": {
+      "source": "CIS_bdpm.txt",
+      "fichier": "bdpm-specialites.csv",
+      "lignes": 15845,
+      "miseAJour": "2026-11-20",
+      "pertes": []
+    },
+    "presentations": {
+      "source": "CIS_CIP_bdpm.txt",
+      "fichier": "bdpm-presentations.csv",
+      "lignes": 20898,
+      "miseAJour": "2026-11-21",
+      "pertes": []
+    },
+    "compositions": {
+      "source": "CIS_COMPO_bdpm.txt",
+      "fichier": "bdpm-compositions.csv",
+      "lignes": 32297,
+      "miseAJour": "2026-11-20",
+      "pertes": []
+    },
+    "avisSmr": {
+      "source": "CIS_HAS_SMR_bdpm.txt",
+      "fichier": "bdpm-avis-smr.csv",
+      "lignes": 15595,
+      "miseAJour": "2026-11-20",
+      "pertes": []
+    },
+    "avisAsmr": {
+      "source": "CIS_HAS_ASMR_bdpm.txt",
+      "fichier": "bdpm-avis-asmr.csv",
+      "lignes": 10146,
+      "miseAJour": "2026-11-20",
+      "pertes": []
+    },
+    "liensAvisCt": {
+      "source": "HAS_LiensPageCT_bdpm.txt",
+      "fichier": "bdpm-liens-avis-ct.csv",
+      "lignes": 10510,
+      "miseAJour": "2026-11-20",
+      "pertes": []
+    },
+    "generiques": {
+      "source": "CIS_GENER_bdpm.txt",
+      "fichier": "bdpm-generiques.csv",
+      "lignes": 10745,
+      "miseAJour": "2026-11-20",
+      "pertes": []
+    },
+    "conditionsPrescription": {
+      "source": "CIS_CPD_bdpm.txt",
+      "fichier": "bdpm-conditions-prescription.csv",
+      "lignes": 28513,
+      "miseAJour": "2026-11-20",
+      "pertes": []
+    },
+    "informationsImportantes": {
+      "source": "CIS_InfoImportantes.txt",
+      "fichier": "bdpm-informations-importantes.csv",
+      "lignes": 10929,
+      "miseAJour": null,
+      "pertes": []
+    },
+    "disponibilite": {
+      "source": "CIS_CIP_Dispo_Spec.txt",
+      "fichier": "bdpm-disponibilite.csv",
+      "lignes": 725,
+      "miseAJour": "2026-11-03",
+      "pertes": []
+    }
+  }
+}

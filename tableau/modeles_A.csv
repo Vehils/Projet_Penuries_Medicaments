@@ -1,0 +1,19 @@
+﻿modèle;indicateur;valeur
+règle simple;accuracy;0,7631172839506173
+régression logistique;accuracy;0,7708333333333334
+random forest;accuracy;0,7862654320987654
+règle simple;auc;0,7643373430725213
+régression logistique;auc;0,8683217081918472
+random forest;auc;0,8683336395720931
+règle simple;rappel (pénuries trouvées);0,7915993537964459
+régression logistique;rappel (pénuries trouvées);0,8384491114701131
+random forest;rappel (pénuries trouvées);0,8174474959612278
+règle simple;précision;0,7335329341317365
+régression logistique;précision;0,7248603351955307
+random forest;précision;0,755223880597015
+règle simple;auc nouvelles;0,5
+régression logistique;auc nouvelles;0,7262198816237125
+random forest;auc nouvelles;0,7300880831430302
+règle simple;nouvelles dans le top 20 %;0,21705426356589147
+régression logistique;nouvelles dans le top 20 %;0,4263565891472868
+random forest;nouvelles dans le top 20 %;0,4496124031007752

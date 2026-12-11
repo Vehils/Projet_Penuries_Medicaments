@@ -1,0 +1,7 @@
+﻿scénario;molécules sans fabricant;molécules qui perdent au moins la moitié;médicaments mitm touchés (sans fabricant)
+le fabricant le plus critique;2;3;14
+les 3 plus critiques;5;10;18
+les 10 plus critiques;5;23;18
+l'Inde;28;240;155
+la Chine;5;72;26
+la Chine et l'Inde;55;383;426

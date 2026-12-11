@@ -1,0 +1,21 @@
+# fichiers et dossiers qu'on n'envoie pas sur github
+
+# mot de passe atlas : ne doit jamais etre publié
+config.py
+
+# l'environnement python (lourd, et chacun recrée le sien avec requirements.txt)
+.venv/
+
+# les réglages de pycharm (propres à mon ordinateur)
+.idea/
+
+# fichiers créés par python quand un script en importe un autre (inutiles)
+__pycache__/
+
+# captures pour les slides, pas sur github
+captures/
+# fichiers de plantage java crées par pycharm
+*.log
+
+# on cache le mini readme du projet BG
+README_BG.me
